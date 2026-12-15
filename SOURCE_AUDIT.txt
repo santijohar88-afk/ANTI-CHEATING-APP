@@ -1,0 +1,8 @@
+Source inspected: EKII_Examination_System_Recovery_Mobile_Improved.html
+HTML title: EKII Teacher
+File size: 522,357 bytes
+Contains teacher dashboard and student exam flows.
+Recovery: offexam_progress + offexam_progress_backup in localStorage; sessionStorage fallback; saveProgress/resumeProgress; endTime-based timer restoration.
+QR: bundled QR decoder/generator code; live camera path uses getUserMedia; image scan path uses createImageBitmap and canvas; BarcodeDetector fallback path exists.
+Network: no external script or stylesheet src tags were found in static scan. Source contains many http:// strings used as XML namespace identifiers, not necessarily network requests. Static source inspection is not a runtime network audit.
+Important: physical Android camera, QR round-trip, data persistence, offline airplane-mode, and printing/export have not been tested here.

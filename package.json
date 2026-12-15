@@ -1,0 +1,20 @@
+{
+  "name": "ekii-ekiii-examination-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fully offline Android wrapper for EKII / EKIII Examination System",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android",
+    "android:open": "cap open android",
+    "android:build:debug": "cd android && gradlew assembleDebug",
+    "android:build:release": "cd android && gradlew assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
